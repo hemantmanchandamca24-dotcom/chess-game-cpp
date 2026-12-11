@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36203885/README.1.md)
+
 # ♟️ Advanced C++ Chess Game
 
 A standalone desktop chess application built entirely in **C++17**,
